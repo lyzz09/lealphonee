@@ -1,0 +1,284 @@
+/* --- ESTILOS GERAIS --- */
+:root {
+    --primary-color: #333; /* Cor principal (texto) */
+    --secondary-color: #0071e3; /* Cor de destaque (links, botões) */
+    --background-light: #f5f5f7; /* Fundo claro */
+    --background-dark: #1d1d1f; /* Fundo escuro (header/footer) */
+    --price-old-color: #888; /* Cor do preço riscado */
+    --price-new-color: #d7263d; /* Cor do preço promocional */
+    --max-width: 1024px;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #fff;
+    color: var(--primary-color);
+    line-height: 1.6;
+}
+
+main {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* --- CABEÇALHO (HEADER) --- */
+header {
+    background-color: var(--background-dark);
+    color: #fff;
+    padding: 15px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.fagrego {
+    height: 40px; /* Ajuste para o tamanho do logo */
+    filter: invert(1); /* Assume que o logo é escuro e inverte para ficar visível no fundo escuro */
+}
+
+.p1 {
+    display: none; /* Esconde no mobile */
+    font-size: 0.85rem;
+    padding: 0 10px;
+    flex-grow: 1;
+    text-align: right;
+}
+
+.p1, .p1 a {
+    color: #a1a1a6;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+/* --- BOTÃO FLUTUANTE ZAP (WHATSAPP) --- */
+.zap {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    z-index: 1000;
+    transition: transform 0.2s ease-in-out;
+}
+
+.zap:hover {
+    transform: scale(1.1);
+}
+
+/* --- SEÇÃO PRINCIPAL (PRODUTO) --- */
+
+.div1 {
+    text-align: center;
+    padding: 20px 0;
+    background-color: var(--background-light);
+    margin: 0 -20px; /* Estende para as bordas do main */
+}
+
+.banner {
+    max-width: 90%;
+    height: auto;
+    border-radius: 10px;
+}
+
+/* Carrossel de cores (div2) */
+.div2 {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    padding: 20px 0;
+}
+
+.img1 {
+    width: 30px;
+    height: 30px;
+    cursor: pointer;
+    border-radius: 50%;
+    opacity: 0.6;
+    transition: opacity 0.2s, transform 0.2s;
+}
+
+.img1:hover {
+    opacity: 1;
+    transform: scale(1.1);
+}
+
+/* Preço e Título */
+.p2 {
+    text-align: center;
+    padding: 10px 0 30px;
+    border-bottom: 1px solid #ddd;
+}
+
+.p2 strong {
+    font-size: 1.8rem;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.p2 s {
+    color: var(--price-old-color);
+    font-size: 1rem;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.p2:not(s) {
+    color: var(--price-new-color);
+    font-size: 2.2rem;
+    font-weight: 700;
+}
+
+/* Especificações (div3) */
+.div3 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px 0;
+    text-align: center;
+}
+
+.img2 {
+    max-width: 250px;
+    height: auto;
+    margin-bottom: 20px;
+}
+
+.div3 ul {
+    list-style: none;
+    padding: 0;
+    text-align: left;
+    max-width: 400px;
+    font-size: 1rem;
+}
+
+.div3 li {
+    padding: 8px 0;
+    border-bottom: 1px dashed #eee;
+}
+
+/* --- SEÇÕES DE DESTAQUE --- */
+.p3, .p5, .p7 {
+    font-size: 1.5rem;
+    font-weight: 600;
+    text-align: center;
+    margin-top: 50px;
+    color: var(--secondary-color);
+    text-transform: uppercase;
+}
+
+.p4, .p6, .p8 {
+    font-size: 2.5rem;
+    font-weight: 800;
+    text-align: center;
+    margin: 10px 0 30px;
+    line-height: 1.2;
+}
+
+/* Imagem de Destaque 1 (div3, mas aqui é img3) */
+.img3 {
+    max-width: 100%;
+    height: auto;
+    margin: 20px auto;
+    display: block;
+}
+
+/* Imagem de Destaque 2 (img4) */
+.img4 {
+    max-width: 100%;
+    height: auto;
+    margin: 20px auto;
+    display: block;
+}
+
+/* Imagem de Destaque 3 (Câmera - gato) */
+.img5 {
+    max-width: 100%;
+    height: auto;
+    margin: 20px auto;
+    display: block;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+/* Vídeo */
+video {
+    width: 100%;
+    max-width: 800px;
+    display: block;
+    margin: 30px auto 50px;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+/* Botão Voltar ao Início */
+.div4 {
+    text-align: center;
+    padding: 20px 0;
+}
+
+.div4 a {
+    text-decoration: none;
+    background-color: var(--secondary-color);
+    color: #fff;
+    padding: 12px 25px;
+    border-radius: 25px;
+    font-weight: 600;
+    transition: background-color 0.2s, transform 0.1s;
+}
+
+.div4 a:hover {
+    background-color: #005bb5;
+    transform: translateY(-2px);
+}
+
+/* --- RODAPÉ (FOOTER) --- */
+footer {
+    background-color: var(--background-dark);
+    color: #a1a1a6;
+    text-align: center;
+    padding: 25px 20px;
+    font-size: 0.8rem;
+    border-top: 1px solid #333;
+    line-height: 1.8;
+}
+
+/* --- RESPONSIVIDADE (MEDIA QUERIES) --- */
+@media (min-width: 768px) {
+    /* Header (Tablet/Desktop) */
+    header {
+        padding: 15px 40px;
+    }
+
+    .p1 {
+        display: block;
+        text-align: center;
+        /* Distribuir os itens do menu */
+        display: flex;
+        gap: 20px;
+        justify-content: flex-end;
+    }
+
+    /* Especificações (div3) - Lado a lado */
+    .div3 {
+        flex-direction: row;
+        text-align: left;
+        gap: 50px;
+        justify-content: center;
+    }
+
+    .img2 {
+        max-width: 300px;
+        margin-bottom: 0;
+    }
+
+    /* Títulos maiores para desktop */
+    .p4, .p6, .p8 {
+        font-size: 3rem;
+    }
+}
